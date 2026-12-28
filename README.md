@@ -28,7 +28,7 @@ Your phone is careful with apps from outside the Play Store. Only do these steps
 
 ## Set it up
 
-1. Open TagLock and allow **Device admin** and **Accessibility**. If Accessibility is grayed out, go to **Settings > Apps > TagLock**, tap the three dots, and choose **Allow restricted settings**.
+1. Open TagLock and allow **Device admin** and **Accessibility**. If Accessibility is grayed out, tap it anyway and tap **OK** on the message. Then go to **Settings > Apps > TagLock**, tap the three dots, choose **Allow restricted settings**, and try again. That option doesn't show up until you've tapped the grayed-out switch once.
 2. Choose your apps and unlock time.
 3. Add an NFC tag (NTAG213 or NTAG215) or a QR code.
 4. Set a password and save it somewhere safe. It can't be recovered.
