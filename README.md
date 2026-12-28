@@ -45,6 +45,8 @@ Try one app with a 1 minute timer first.
 
 **Schedules:** Pick days and times, and the lock turns on and off by itself. While a schedule has it off, TagLock can be changed or uninstalled.
 
+**Settings block:** While the lock is on, TagLock closes the settings pages that can turn it off or uninstall it. You can switch this off in **Settings**, under Protection. With it off, anyone can turn TagLock off or uninstall it from the phone's settings.
+
 **Unlock limit:** Set how many scans you get each day, a wait between scans, or both. When you're out of scans, only your password opens your apps before midnight.
 
 ## Update or uninstall
