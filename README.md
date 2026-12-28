@@ -41,6 +41,12 @@ The first time you open TagLock, a checklist walks you through these steps.
 
 Try one app with a 1 minute timer first.
 
+### Optional extras
+
+**Schedules:** Pick days and times, and the lock turns on and off by itself. While a schedule has it off, TagLock can be changed or uninstalled.
+
+**Unlock limit:** Set how many scans you get each day, a wait between scans, or both. When you're out of scans, only your password opens your apps before midnight.
+
 ## Update or uninstall
 
 **Turn the lock off first.** To update, install the new version over the old one. To uninstall, tap **Remove TagLock from this phone**, then uninstall it normally.
