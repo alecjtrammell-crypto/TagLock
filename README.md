@@ -1,6 +1,9 @@
 # TagLock
 Locks the Android apps you choose until you scan an NFC tag or QR code
 
+> [!NOTE]
+> **TagLock is still in development.** Have an idea to make it better? [Send me your suggestion](https://github.com/alecjtrammell-crypto/TagLock/issues/new) and I'll try to add it. You'll need a free GitHub account.
+
 ## Install TagLock
 
 You need Android 10 or newer.
