@@ -43,6 +43,10 @@ Try one app with a 1 minute timer first.
 
 ### Optional extras
 
+**Profiles:** Block different apps in different places, such as Home and Work. Tap the small button next to TagLock, then **Add Profile**. When you're at the place, tap **Use where I am now**. TagLock switches by itself when you arrive or leave, usually soon after you turn on your screen. **Traveling** is used everywhere else.
+
+Profiles need your location allowed all the time. It stays on your phone, and TagLock has no internet access. If your location is off, the apps from every profile are blocked until it's back on. If TagLock switches while you're still there, tap the profile, then **Name and place**, and pick a bigger size.
+
 **Schedules:** Pick days and times, and the lock turns on and off by itself. While a schedule has it off, TagLock can be changed or uninstalled.
 
 **Settings block:** While the lock is on, TagLock closes the settings pages that can turn it off or uninstall it. You can switch this off in **Settings**, under Protection. With it off, anyone can turn TagLock off or uninstall it from the phone's settings.
